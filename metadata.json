@@ -1,0 +1,6 @@
+{
+  "name": "PATHPILOT AI",
+  "description": "Your Future. Your Path. Your AI Companion. An intelligent personal AI career companion guiding students from career discovery to becoming job-ready.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
